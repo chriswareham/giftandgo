@@ -2,8 +2,6 @@
 -- request table
 --
 
-CREATE SEQUENCE request_id;
-
 CREATE TABLE request (
     id           SERIAL PRIMARY KEY,
     uri          TEXT NOT NULL DEFAULT '',
