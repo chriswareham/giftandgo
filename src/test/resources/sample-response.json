@@ -1,0 +1,19 @@
+{
+    "transportRecords": [
+        {
+            "name": "John Smith",
+            "transportType": "BIKE",
+            "topSpeed": 12.1
+        },
+        {
+            "name": "Mike Smith",
+            "transportType": "SUV",
+            "topSpeed": 95.5
+        },
+        {
+            "name": "Jenny Walters",
+            "transportType": "SCOOTER",
+            "topSpeed": 15.3
+        }
+    ]
+}
